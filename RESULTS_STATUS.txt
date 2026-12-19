@@ -1,0 +1,16 @@
+CAMPAIGN RESULT SNAPSHOT:
+Campaign: InterneePK_Local_Awareness_Test
+Campaign list status: In progress
+Synthetic recipient records: 1
+Email Sent: 1
+Email Opened: 0
+Clicked Link: 0
+Submitted Data: 0
+Email Reported: 0
+
+The CSV contains one record for training-user@example.invalid with status "Email Sent". This is a synthetic .invalid address and is not evidence of external mailbox delivery or real-person participation. The screenshot is a snapshot while the campaign is marked In progress.
+
+SEPARATE MAILPIT SMTP TEST:
+GoPhish's default test email was received by local Mailpit from awareness@localhost to training-user@example.invalid. This verifies local SMTP connectivity only. It was not the custom awareness template and is not proof that the campaign email was received by Mailpit.
+
+Do not claim external delivery, employee engagement, or awareness-effectiveness metrics.

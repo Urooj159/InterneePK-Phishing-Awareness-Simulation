@@ -1,0 +1,12 @@
+Subject: A quick account-safety check
+
+Hello {{.FirstName}},
+
+As part of a planned security-awareness exercise, please review the short account-safety notice using the link below:
+
+{{.URL}}
+
+If you are unsure whether a message is genuine, do not interact with it. Report it through your organization's approved reporting channel.
+
+Regards,
+Security Awareness Team

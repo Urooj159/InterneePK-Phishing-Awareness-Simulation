@@ -1,0 +1,25 @@
+# Project Video Voiceover
+
+## Project introduction
+Hello everyone. This video presents my Internee dot pk phishing awareness simulation project, developed with GoPhish.
+
+## Project objective
+The goal is to demonstrate how phishing-awareness training can help people identify suspicious messages and make safer decisions online.
+
+## GoPhish environment
+I configured GoPhish version zero point twelve point one locally, prepared an awareness email template, and created an educational landing page.
+
+## Privacy by design
+The landing page does not request passwords or multi-factor codes. The submitted-data capture setting is switched off, and the test group uses a synthetic address.
+
+## Campaign result
+The GoPhish results show one email-sent event for the synthetic recipient, with zero opens, zero clicks, zero submitted data, and zero reports. The campaign list shows it as in progress.
+
+## SMTP verification
+Separately, I verified the local SMTP connection using Mailpit. Mailpit received GoPhish's default test email; this was not the custom awareness template.
+
+## Conclusion
+This project brings together safe configuration, synthetic testing, evidence-based reporting, and practical phishing-awareness guidance. Thank you for watching.
+
+
+Voice direction: Professional, friendly female voice; clear English; medium pace. The narration intentionally distinguishes the campaign CSV event from the separate Mailpit default test email.

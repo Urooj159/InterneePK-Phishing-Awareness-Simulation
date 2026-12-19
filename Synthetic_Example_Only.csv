@@ -1,0 +1,11 @@
+participant_code,email_sent,email_opened,link_clicked,email_reported
+SYN001,1,1,1,0
+SYN002,1,1,0,1
+SYN003,1,0,0,0
+SYN004,1,1,1,0
+SYN005,1,1,0,1
+SYN006,1,0,0,0
+SYN007,1,1,1,0
+SYN008,1,1,0,1
+SYN009,1,0,0,0
+SYN010,1,1,1,0

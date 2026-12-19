@@ -1,0 +1,2 @@
+id,status,ip,latitude,longitude,send_date,reported,modified_date,email,first_name,last_name,position
+Y2u4V7p,Email Sent,,0,0,2026-12-19T05:47:08.0915873Z,false,2026-12-19T05:47:08.0915873Z,training-user@example.invalid,Test,User,

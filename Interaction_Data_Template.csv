@@ -1,0 +1,5 @@
+participant_code,event_type,event_timestamp,source_campaign_id,notes
+P001,email_sent,,,Replace with anonymized actual event
+P001,email_opened,,,Only if open tracking enabled; interpret cautiously
+P001,link_clicked,,,Use unique participant code
+P002,email_reported,,,Record report event if available

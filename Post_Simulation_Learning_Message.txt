@@ -1,0 +1,13 @@
+Subject: Security reminder — how to recognize phishing
+
+Hello Team,
+
+Thank you for supporting our security-awareness activities.
+
+Before acting on an unexpected email, check the sender's full address, inspect the destination of links, and be cautious of urgent requests or requests for confidential information. Verify unusual requests through a separate trusted channel.
+
+Never share your password or MFA code through an email link. If a message looks suspicious—or if you have already clicked—report it promptly using the approved internal reporting process.
+
+Security is a shared responsibility. The purpose of awareness exercises is to learn and improve, not to blame individuals.
+
+Security Awareness Team
